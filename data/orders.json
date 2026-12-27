@@ -1,0 +1,6 @@
+[
+  { "id": 1001, "region": "KR", "status": "open", "item": "running shoes", "amount": 89000 },
+  { "id": 1002, "region": "KR", "status": "shipped", "item": "rain jacket", "amount": 129000 },
+  { "id": 1003, "region": "JP", "status": "open", "item": "backpack", "amount": 76000 },
+  { "id": 1004, "region": "US", "status": "open", "item": "water bottle", "amount": 24000 }
+]
